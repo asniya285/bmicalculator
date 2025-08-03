@@ -1,0 +1,108 @@
+body {
+  margin: 0 auto;
+  background: linear-gradient(to right, #2193b0, #6dd5ed); /* ocean blue */
+
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Navbar */
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.4rem;
+}
+.nav-link {
+  color: white;
+  transition: color 0.3s ease, background-color 0.3s ease;
+  padding: 6px 12px;
+  border-radius: 5px;
+}
+
+.nav-link:hover {
+  background-color: #1de9b6; /* Light mint */
+  color: #1b1b1b; /* Dark text */
+}
+
+
+
+/* Header */
+.custom-header {
+  background-color: #00796b;
+  color: white;
+  text-align: center;
+  padding: 2rem 1rem;
+  border-bottom: 5px solid #004d40;
+}
+
+/* Info section */
+.bmi-info {
+  max-width: 800px;
+  padding: 1rem 2rem;
+}
+
+/* Calculator layout */
+.main-content {
+  display: flex;
+  justify-content: center;
+  padding: 3rem 1rem;
+}
+
+.bmi-container {
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 1rem;
+  width: 100%;
+  max-width: 500px;
+  background-image: linear-gradient(to top left, #ffffff, #f0f8ff);
+  border: 1px solid #dee2e6;
+}
+
+.result-box {
+  background-color: #e3f2fd;
+  padding: 1rem;
+  border-radius: 0.75rem;
+  border-left: 5px solid #2196f3;
+}
+
+/* Footer */
+.custom-footer {
+  background-color: #263238;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  margin-top: 2rem;
+}
+
+.btn-primary {
+  background-color: #1976d2;
+  border: none;
+}
+.btn-gradient {
+  background: linear-gradient(135deg, #8e2de2, #4a00e0);
+  color: white;
+  border: none;
+  font-weight: 500;
+  border-radius: 10px;
+  padding: 10px 20px;
+  transition: 0.3s ease;
+}
+
+.btn-gradient:hover {
+  background: linear-gradient(135deg, #7b1fa2, #3700b3);
+  color: white;
+}
+.btn-reset {
+  background: linear-gradient(135deg, #ff6a6a, #ff4e50);
+  color: white;
+  border: none;
+  font-weight: 500;
+  border-radius: 10px;
+  padding: 10px 20px;
+  transition: 0.3s ease;
+}
+
+.btn-reset:hover {
+  background: linear-gradient(135deg, #e63946, #c53030);
+  color: white;
+}
+
